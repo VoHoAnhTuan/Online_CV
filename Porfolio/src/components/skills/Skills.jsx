@@ -1,5 +1,6 @@
 import React from "react";
-import SkillsLevel from "./SkillsLevel.jsx"
+import SkillsLevel from "./SkillsLevel.jsx";
+import DomeGallery from "./DomeGallery.jsx";
 
 const Skills = () => {
   return (
@@ -18,13 +19,16 @@ const Skills = () => {
                 Skills
               </h1>
             </div>
-            <div className="sm:order-1 text-slate-500">
-                <SkillsLevel skillName='HTML' percentage='90%'/>
-                <SkillsLevel skillName='CSS' percentage='80%'/>
-                <SkillsLevel skillName='JS' percentage='70%'/>
-              </div>
+            {/* <div className="sm:order-1 text-slate-500">
+              <SkillsLevel skillName="HTML" percentage="90%" />
+              <SkillsLevel skillName="CSS" percentage="80%" />
+              <SkillsLevel skillName="JS" percentage="70%" />
+            </div> */}
+            <div className="w-full h-72 border border-primary rounded-xl overflow-hidden">
+              <DomeGallery fitBasis="max" grayscale={false} />
             </div>
           </div>
+        </div>
       </section>
     </>
   );
